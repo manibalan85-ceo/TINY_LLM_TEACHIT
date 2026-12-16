@@ -18,9 +18,3 @@ A lightweight, interactive browser-based web application that lets users train a
 * **Reset & Iterate:** Clear trained states anytime to experiment with new datasets and approaches.
 
 
-
-
-## Project Structure
-TINY_LLM_TEACHIT/
-├── index.html      # Main web application (UI, styling, and model logic)
-└── README.md       # Project documentation
